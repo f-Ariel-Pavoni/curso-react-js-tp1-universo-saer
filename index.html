@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El universo de Juan José Saer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header id="encabezado" class="container text-center py-4">
+      <h1>El universo de Juan José Saer</h1>
+
+      <nav>
+        <ul class="nav justify-content-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#inicio">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#obras">Obras</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#lecturas">Lecturas</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container my-3">
+      <article class="card contenido-principal mb-5" id="inicio">
+        <div class="card-body">
+          <h2>Una región literaria única</h2>
+          <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+              <img
+                src="assets/img/juan_jose_saer.jpg"
+                alt="Fotografía del escritor Juan José Saer"
+                class="img-fluid my-3"
+              />
+            </div>
+
+            <div class="col-md-7 d-flex flex-column justify-content-center">
+              <p>
+                La obra de <strong>Juan José Saer</strong> se desarrolla
+                principalmente en una región inspirada en Santa Fe y sus
+                alrededores. Sus novelas y relatos construyen un universo
+                narrativo complejo donde el tiempo, la memoria y la percepción
+                ocupan un lugar <em>central</em>. Muchos lectores consideran que
+                esta zona constituye una verdadera
+                <mark>identidad literaria</mark>.
+              </p>
+              <p>
+                A lo largo de sus libros reaparecen personajes, lugares y
+                acontecimientos que conforman una red de relaciones única en la
+                literatura argentina. Más que un escenario, la llamada "zona"
+                funciona como un espacio de exploración donde realidad y memoria
+                se entrelazan constantemente.
+              </p>
+            </div>
+          </div>
+
+          <h3>Un posible recorrido de lecturas</h3>
+
+          <ol>
+            <li>Cicatrices</li>
+            <li>Nadie nada nunca</li>
+            <li>Glosa</li>
+          </ol>
+        </div>
+      </article>
+
+      <section class="card mb-4" id="obras">
+        <div class="card-body">
+          <h2>Obras destacadas</h2>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100">
+                <img
+                  src="assets/img/Cicatrices_Fte_900x.webp"
+                  class="card-img-top"
+                  alt="Portada de Cicatrices"
+                />
+
+                <div class="card-body">
+                  <h3 class="card-title">Cicatrices</h3>
+                  <p class="card-text">
+                    Una de las novelas fundamentales de Saer, donde distintas
+                    historias se cruzan para construir una mirada compleja sobre
+                    la realidad.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100">
+                <img
+                  src="assets/img/Nadienadanunca_Fte_900x.webp"
+                  class="card-img-top"
+                  alt="Portada de Nadie nada nunca"
+                />
+
+                <div class="card-body">
+                  <h3 class="card-title">Nadie nada nunca</h3>
+                  <p class="card-text">
+                    Una novela atravesada por la violencia latente y la
+                    percepción del tiempo en el paisaje del litoral.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100">
+                <img
+                  src="assets/img/Glosa_Fte_900x.webp"
+                  class="card-img-top"
+                  alt="Portada de Glosa"
+                />
+
+                <div class="card-body">
+                  <h3 class="card-title">Glosa</h3>
+                  <p class="card-text">
+                    Considerada una de las grandes novelas argentinas
+                    contemporáneas, construida a partir de una conversación y
+                    sus múltiples versiones.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="lecturas">
+        <div class="card-body">
+          <h2>Recomendanos una lectura</h2>
+
+          <form>
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                class="form-control"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="tipo-obra" class="form-label">Tipo de lectura</label>
+              <select id="tipo-obra" name="tipo-obra" class="form-select">
+                <option value="novela">Novela</option>
+                <option value="cuento">Cuento</option>
+                <option value="ensayo">Ensayo</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary mt-3">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container text-center py-4">
+      <small>
+        Tarea 1 - El universo de Juan José Saer · Proyecto educativo
+        desarrollado con HTML y CSS.
+        <br />
+        Ariel Pavoni - 2026
+      </small>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+```

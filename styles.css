@@ -1,0 +1,58 @@
+:root {
+  --fuente-base: "Lora", serif;
+  --color-principal: #2f4f4f;
+  --color-secundario: #d8c3a5;
+}
+
+body {
+  font-family: var(--fuente-base);
+  background-color: var(--color-secundario);
+  color: var(--color-principal);
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+p,
+li {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.contenido-principal img {
+  max-width: 300px;
+  border-radius: 12px;
+}
+
+#encabezado {
+  border-bottom: 2px solid var(--color-principal);
+  margin-bottom: 2rem;
+}
+
+nav a,
+nav a:visited {
+  color: var(--color-principal);
+  transition: opacity 0.2s;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+footer {
+  border-top: 1px solid var(--color-principal);
+  margin-top: 2rem;
+}
