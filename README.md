@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Este proyecto consiste en una página web desarrollada con HTML5 y CSS3 como parte de la Unidad 1 del curso "Antes de React".
+Este proyecto consiste en una página web desarrollada con HTML5 y CSS3 como parte de la Unidad 1 "Antes de React" del Curso de Desarrollo en React JS ID 181751.
 
 La página presenta una breve introducción al universo literario de Juan José Saer, una selección de obras destacadas y un formulario para recomendar nuevas lecturas.
 
