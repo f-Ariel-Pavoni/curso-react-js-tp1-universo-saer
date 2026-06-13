@@ -45,7 +45,7 @@ Para el diseño visual se utilizaron estilos propios en CSS y componentes de Boo
 1. Clonar este repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone [URL_DEL_REPOSITORIO](https://github.com/f-Ariel-Pavoni/curso-react-js-tp1-universo-saer.git)
 ```
 
 2. Ingresar al directorio del proyecto:
